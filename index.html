@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nakuru Youth Skills Foundation empowers young people through digital skills, mentorship and community action.">
+  <title>Nakuru Youth Skills Foundation | Skills for a Brighter Future</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="NYSF home">
+        <span class="brand-mark">N</span><span>NYSF<span class="brand-dot">.</span><small>NAKURU YOUTH SKILLS FOUNDATION</small></span>
+      </a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a><a href="#about">About us</a><a href="#programs">Our programs</a><a href="#impact">Our impact</a><a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-small">Get involved <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="container hero-content">
+        <div class="eyebrow light"><span></span> BUILDING TOMORROW, TODAY</div>
+        <h1>Unlock your potential.<br><em>Shape your future.</em></h1>
+        <p>We equip young people in Nakuru with practical skills, mentorship and opportunities to create a better future for themselves and their communities.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#programs">Explore our programs <span>↗</span></a><a class="text-link light-link" href="#about">Discover our story <span>→</span></a></div>
+        <div class="hero-note"><span class="note-line"></span> EMPOWERING YOUTH. TRANSFORMING COMMUNITIES.</div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 04</div>
+    </section>
+
+    <section class="intro section-pad" id="about">
+      <div class="container intro-grid">
+        <div><div class="eyebrow"><span></span> WHO WE ARE</div><h2>Opportunity should<br>have <em>no limits.</em></h2></div>
+        <div class="intro-copy"><p class="lead">Nakuru Youth Skills Foundation is a community-focused organisation committed to helping young people turn ambition into action.</p><p>Through practical training, career guidance and community projects, we create spaces where young people can learn, connect and take the next step with confidence.</p><a class="text-link" href="#contact">Work with us <span>→</span></a></div>
+      </div>
+    </section>
+
+    <section class="programs section-pad" id="programs">
+      <div class="container">
+        <div class="section-heading"><div><div class="eyebrow"><span></span> WHAT WE DO</div><h2>Skills that open<br><em>new doors.</em></h2></div><p>We focus on practical pathways that help young people participate confidently in the modern economy.</p></div>
+        <div class="program-grid">
+          <article class="program-card"><div class="card-top"><span class="program-number">01 / LEARN</span><span class="card-icon">⌘</span></div><div class="program-symbol">✳</div><h3>Digital skills</h3><p>Build confidence with computers, web technologies, online safety and essential digital tools.</p><a href="#contact" aria-label="Ask about digital skills">Explore program <span>↗</span></a></article>
+          <article class="program-card featured"><div class="card-top"><span class="program-number">02 / GROW</span><span class="card-icon">↗</span></div><div class="program-symbol">◎</div><h3>Career mentorship</h3><p>Connect with mentors who share guidance on careers, entrepreneurship and personal growth.</p><a href="#contact" aria-label="Ask about career mentorship">Explore program <span>↗</span></a></article>
+          <article class="program-card"><div class="card-top"><span class="program-number">03 / ACT</span><span class="card-icon">✦</span></div><div class="program-symbol">⌂</div><h3>Community action</h3><p>Take part in local initiatives that encourage teamwork, leadership and positive change.</p><a href="#contact" aria-label="Ask about community action">Explore program <span>↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="impact section-pad" id="impact">
+      <div class="container impact-grid">
+        <div class="impact-copy"><div class="eyebrow light"><span></span> THE CHANGE WE SEEK</div><h2>Small steps.<br><em>Lasting impact.</em></h2><p>We believe that when young people gain access to knowledge, support and opportunity, entire communities move forward.</p><a class="btn btn-outline" href="#contact">Be part of the change <span>↗</span></a></div>
+        <div class="impact-stats"><div class="stat"><strong>01</strong><span>Practical learning<br>for real-world needs</span></div><div class="stat"><strong>02</strong><span>Mentorship that<br>builds confidence</span></div><div class="stat"><strong>03</strong><span>Community-led<br>positive change</span></div><p class="stat-note">Our focus is meaningful opportunity, not just numbers.</p></div>
+      </div>
+    </section>
+
+    <section class="join section-pad">
+      <div class="container join-inner"><div><div class="eyebrow"><span></span> YOUR NEXT CHAPTER STARTS HERE</div><h2>Make your potential<br><em>count.</em></h2></div><a class="btn btn-primary" href="#contact">Join our community <span>↗</span></a></div>
+    </section>
+
+    <section class="contact section-pad" id="contact">
+      <div class="container contact-grid">
+        <div><div class="eyebrow light"><span></span> GET IN TOUCH</div><h2>Let's create<br><em>possibility.</em></h2><p class="contact-intro">Interested in our programs, volunteering or partnering with us? Send us a message.</p><div class="contact-detail"><span>EMAIL</span><a href="mailto:hello@nysf.example">hello@nysf.example</a></div><div class="contact-detail"><span>LOCATION</span><p>Nakuru, Kenya</p></div></div>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="e.g. Alex Mwangi" required minlength="2">
+          <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="interest">I'm interested in</label><select id="interest" name="interest" required><option value="">Choose an option</option><option>Joining a program</option><option>Volunteering</option><option>Partnership</option><option>General enquiry</option></select>
+          <label for="message">Your message</label><textarea id="message" name="message" rows="4" placeholder="Tell us how we can help..." required minlength="10"></textarea>
+          <button class="btn btn-primary submit-btn" type="submit">Send message <span>↗</span></button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-top"><a class="brand footer-brand" href="#home"><span class="brand-mark">N</span><span>NYSF<span class="brand-dot">.</span><small>NAKURU YOUTH SKILLS FOUNDATION</small></span></a><p>Empowering youth. Transforming communities.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> Nakuru Youth Skills Foundation</span><span>Designed with purpose in Nakuru, Kenya.</span></div></footer>
+</body>
+</html>
